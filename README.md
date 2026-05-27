@@ -2,11 +2,11 @@
 
 Welcome to the **Framework-Purple-Team-Linux** repository! This project provides a robust, Bash-based cybersecurity framework designed for Purple Team operations on Linux environments.
 
-## 📌 Overview
+## Overview
 
 The Purple Team framework is created to streamline and automate both offensive (Red Team) and defensive (Blue Team) cybersecurity exercises. It allows security professionals to deploy modules, execute simulated attacks, and monitor system defenses and logs from a centralized interface. The framework is designed to be modular and easily extensible.
 
-## 🚀 Key Features
+## Key Features
 
 - **Automated Deployment**: Includes an `install.sh` script to set up dependencies and a `deploy_and_run.sh` script to launch the framework seamlessly.
 - **Modular Architecture**: Features a dedicated `modules/` directory, allowing users to plug in custom scripts for specific attack simulations or defensive monitoring tasks.
@@ -14,7 +14,7 @@ The Purple Team framework is created to streamline and automate both offensive (
 - **Logging & Reporting**: Automatically generates detailed execution logs (`logs/`) and comprehensive post-action reports (`reports/`) for analysis.
 - **Target Reset Mechanism**: The `reset_target.sh` script ensures that target environments can be easily restored to a baseline state after exercises.
 
-## 📁 Repository Structure
+## Repository Structure
 
 - `framework.sh`: The main execution script for the Purple Team framework.
 - `install.sh`: Setup script for installing required dependencies.
@@ -24,7 +24,7 @@ The Purple Team framework is created to streamline and automate both offensive (
 - `logs/`: Directory for storing execution logs.
 - `reports/`: Directory for generating and storing assessment reports.
 
-## 🛠️ Usage
+## Usage
 
 To get started with the framework:
 1. Ensure you are running a compatible Linux distribution.
